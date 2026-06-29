@@ -1,0 +1,284 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#222;
+}
+
+/* Navbar */
+
+nav{
+    background:#0f172a;
+    color:white;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav h2{
+    font-size:24px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:500;
+}
+
+#cartCount{
+    background:red;
+    padding:3px 8px;
+    border-radius:50%;
+    margin-left:5px;
+    font-size:14px;
+}
+
+/* Container */
+
+.container{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.container h1{
+    margin-bottom:20px;
+}
+
+/* Search Box */
+
+#searchBox{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:30px;
+    font-size:16px;
+    outline:none;
+}
+
+#searchBox:focus{
+    border-color:#2563eb;
+}
+
+/* Product Grid */
+
+.product-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+/* Product Card */
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 12px rgba(0,0,0,.12);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:contain;
+    background:#fff;
+    padding:10px;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    font-size:18px;
+    margin-bottom:10px;
+    min-height:50px;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.rating{
+    margin:10px 0;
+    color:#ff9800;
+}
+
+/* Buttons */
+
+.btn{
+    width:100%;
+    border:none;
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    cursor:pointer;
+    border-radius:8px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+/* Product Details Page */
+
+.product-details{
+    display:flex;
+    gap:30px;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,.12);
+}
+
+.product-details img{
+    width:350px;
+    object-fit:contain;
+}
+
+.details{
+    flex:1;
+}
+
+.details h2{
+    margin-bottom:15px;
+}
+
+.details p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+.price-big{
+    color:green;
+    font-size:32px;
+    margin:20px 0;
+}
+
+/* Cart Page */
+
+.cart-item{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+}
+
+.cart-item img{
+    width:100px;
+    height:100px;
+    object-fit:contain;
+}
+
+.cart-info{
+    flex:1;
+}
+
+.cart-info h3{
+    margin-bottom:10px;
+}
+
+.qty-btn{
+    padding:6px 12px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    margin:0 8px;
+    border-radius:5px;
+}
+
+.remove-btn{
+    border:none;
+    background:red;
+    color:white;
+    padding:10px 15px;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+/* Bill Summary */
+
+.summary{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+}
+
+.summary h2{
+    margin-bottom:12px;
+}
+
+.summary p{
+    margin:8px 0;
+}
+
+/* Loading */
+
+.loading{
+    text-align:center;
+    margin-top:100px;
+    font-size:24px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        padding:15px;
+    }
+
+    .container{
+        width:95%;
+    }
+
+    .product-details{
+        flex-direction:column;
+    }
+
+    .product-details img{
+        width:100%;
+    }
+
+    .cart-item{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .remove-btn{
+        width:100%;
+    }
+}
